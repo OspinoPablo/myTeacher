@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservar Sesión - myTEACHER</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/booking.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <a href="index.html" class="logo">myTEACHER</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="search-tutors.html">Buscar Tutores</a></li>
+                <li><a href="student-dashboard.html">Mi Dashboard</a></li>
+                <li><a href="login.html" class="btn btn-outline btn-small">Iniciar Sesión</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="booking-main">
+        <div class="container">
+            <div class="booking-header">
+                <a href="tutor-profile.html" class="back-link">← Volver al Perfil</a>
+                <h1>Reservar Sesión con María Álvarez</h1>
+            </div>
+
+            <div class="booking-layout">
+                <div class="booking-form-container">
+                    <div class="booking-steps">
+                        <div class="step active">
+                            <div class="step-number">1</div>
+                            <span>Fecha y Hora</span>
+                        </div>
+                        <div class="step-line"></div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <span>Detalles</span>
+                        </div>
+                        <div class="step-line"></div>
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <span>Confirmación</span>
+                        </div>
+                    </div>
+
+                    <section class="booking-section">
+                        <h2>Selecciona Fecha y Hora</h2>
+                        
+                        <div class="date-time-selector">
+                            <div class="calendar-container">
+                                <div class="calendar-header">
+                                    <button class="calendar-nav">‹</button>
+                                    <h3 class="calendar-month">Enero 2025</h3>
+                                    <button class="calendar-nav">›</button>
+                                </div>
+                                <div class="calendar-grid">
+                                    <div class="calendar-days">
+                                        <span>L</span>
+                                        <span>M</span>
+                                        <span>M</span>
+                                        <span>J</span>
+                                        <span>V</span>
+                                        <span>S</span>
+                                        <span>D</span>
+                                    </div>
+                                    <div class="calendar-dates">
+                                        <button class="date-btn disabled">28</button>
+                                        <button class="date-btn disabled">29</button>
+                                        <button class="date-btn disabled">30</button>
+                                        <button class="date-btn disabled">31</button>
+                                        <button class="date-btn available">1</button>
+                                        <button class="date-btn available">2</button>
+                                        <button class="date-btn available">3</button>
+                                        <button class="date-btn available">4</button>
+                                        <button class="date-btn available">5</button>
+                                        <button class="date-btn available">6</button>
+                                        <button class="date-btn available">7</button>
+                                        <button class="date-btn available">8</button>
+                                        <button class="date-btn available selected">9</button>
+                                        <button class="date-btn">10</button>
+                                        <button class="date-btn available">11</button>
+                                        <button class="date-btn available">12</button>
+                                        <button class="date-btn available">13</button>
+                                        <button class="date-btn available">14</button>
+                                        <button class="date-btn available">15</button>
+                                        <button class="date-btn available">16</button>
+                                        <button class="date-btn">17</button>
+                                        <button class="date-btn available">18</button>
+                                        <button class="date-btn available">19</button>
+                                        <button class="date-btn available">20</button>
+                                        <button class="date-btn available">21</button>
+                                        <button class="date-btn available">22</button>
+                                        <button class="date-btn available">23</button>
+                                        <button class="date-btn">24</button>
+                                        <button class="date-btn available">25</button>
+                                        <button class="date-btn available">26</button>
+                                        <button class="date-btn available">27</button>
+                                        <button class="date-btn available">28</button>
+                                        <button class="date-btn available">29</button>
+                                        <button class="date-btn available">30</button>
+                                        <button class="date-btn">31</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="time-slots-container">
+                                <h3>Horarios Disponibles - Jueves 9 de Enero</h3>
+                                <div class="time-slots">
+                                    <button class="time-slot">4:00 PM</button>
+                                    <button class="time-slot">5:00 PM</button>
+                                    <button class="time-slot selected">6:00 PM</button>
+                                    <button class="time-slot">7:00 PM</button>
+                                    <button class="time-slot">8:00 PM</button>
+                                    <button class="time-slot">9:00 PM</button>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="booking-section">
+                        <h2>Detalles de la Sesión</h2>
+                        
+                        <div class="form-group">
+                            <label>Duración de la Sesión</label>
+                            <div class="duration-options">
+                                <label class="duration-option">
+                                    <input type="radio" name="duration" value="60" checked>
+                                    <span class="duration-card">
+                                        <span class="duration-time">1 hora</span>
+                                        <span class="duration-price">$35</span>
+                                    </span>
+                                </label>
+                                <label class="duration-option">
+                                    <input type="radio" name="duration" value="90">
+                                    <span class="duration-card">
+                                        <span class="duration-time">1.5 horas</span>
+                                        <span class="duration-price">$52</span>
+                                    </span>
+                                </label>
+                                <label class="duration-option">
+                                    <input type="radio" name="duration" value="120">
+                                    <span class="duration-card">
+                                        <span class="duration-time">2 horas</span>
+                                        <span class="duration-price">$65</span>
+                                    </span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Materia</label>
+                            <select id="subject" name="subject">
+                                <option value="matematicas">Matemáticas</option>
+                                <option value="fisica">Física</option>
+                                <option value="calculo">Cálculo</option>
+                                <option value="algebra">Álgebra</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="level">Nivel Educativo</label>
+                            <select id="level" name="level">
+                                <option value="secundaria">Secundaria</option>
+                                <option value="preparatoria">Preparatoria</option>
+                                <option value="universidad">Universidad</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Modalidad</label>
+                            <div class="modality-options">
+                                <label class="modality-option">
+                                    <input type="radio" name="modality" value="online" checked>
+                                    <span class="modality-card">
+                                        <span class="modality-icon">💻</span>
+                                        <span class="modality-label">En Línea</span>
+                                    </span>
+                                </label>
+                                <label class="modality-option">
+                                    <input type="radio" name="modality" value="presencial">
+                                    <span class="modality-card">
+                                        <span class="modality-icon">📍</span>
+                                        <span class="modality-label">Presencial</span>
+                                    </span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="notes">Notas Adicionales (Opcional)</label>
+                            <textarea id="notes" name="notes" rows="4" placeholder="Menciona temas específicos que quieres cubrir, áreas donde necesitas ayuda, o cualquier información relevante para el tutor..."></textarea>
+                        </div>
+                    </section>
+
+                    <div class="booking-actions">
+                        <button class="btn btn-outline">Cancelar</button>
+                        <button class="btn btn-primary btn-large">Confirmar Reserva</button>
+                    </div>
+                </div>
+
+                <aside class="booking-summary">
+                    <div class="summary-card">
+                        <h3>Resumen de la Reserva</h3>
+                        
+                        <div class="tutor-summary">
+                            <div class="tutor-summary-avatar">MA</div>
+                            <div>
+                                <h4>María Álvarez</h4>
+                                <div class="star-rating">★★★★★</div>
+                            </div>
+                        </div>
+
+                        <div class="summary-details">
+                            <div class="summary-item">
+                                <span class="summary-label">📅 Fecha:</span>
+                                <span class="summary-value">Jueves, 9 de Enero 2025</span>
+                            </div>
+                            <div class="summary-item">
+                                <span class="summary-label">🕐 Hora:</span>
+                                <span class="summary-value">6:00 PM - 7:00 PM</span>
+                            </div>
+                            <div class="summary-item">
+                                <span class="summary-label">⏱️ Duración:</span>
+                                <span class="summary-value">1 hora</span>
+                            </div>
+                            <div class="summary-item">
+                                <span class="summary-label">📚 Materia:</span>
+                                <span class="summary-value">Matemáticas</span>
+                            </div>
+                            <div class="summary-item">
+                                <span class="summary-label">💻 Modalidad:</span>
+                                <span class="summary-value">En Línea</span>
+                            </div>
+                        </div>
+
+                        <div class="summary-divider"></div>
+
+                        <div class="summary-pricing">
+                            <div class="pricing-item">
+                                <span>Sesión (1 hora)</span>
+                                <span>$35.00</span>
+                            </div>
+                            <div class="pricing-item">
+                                <span>Tarifa de servicio</span>
+                                <span>$3.50</span>
+                            </div>
+                            <div class="pricing-total">
+                                <span>Total</span>
+                                <span>$38.50</span>
+                            </div>
+                        </div>
+
+                        <div class="summary-note">
+                            <p><strong>Política de Cancelación:</strong></p>
+                            <p>Puedes cancelar hasta 24 horas antes de la sesión para obtener un reembolso completo.</p>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2025 myTEACHER. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

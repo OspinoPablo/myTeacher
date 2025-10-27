@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Estudiante - myTEACHER</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <a href="index.html" class="logo">myTEACHER</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="search-tutors.html">Buscar Tutores</a></li>
+                <li><a href="student-dashboard.html">Mi Dashboard</a></li>
+                <li>
+                    <div class="user-menu">
+                        <span class="user-avatar">JP</span>
+                        <span class="user-name">Juan Pérez</span>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="dashboard-main">
+        <div class="container">
+            <div class="dashboard-layout">
+                <aside class="dashboard-sidebar">
+                    <nav class="sidebar-nav">
+                        <a href="#" class="nav-item active">
+                            <span class="nav-icon">📊</span>
+                            <span>Dashboard</span>
+                        </a>
+                        <a href="#" class="nav-item">
+                            <span class="nav-icon">📅</span>
+                            <span>Mis Sesiones</span>
+                        </a>
+                        <a href="#" class="nav-item">
+                            <span class="nav-icon">⭐</span>
+                            <span>Tutores Favoritos</span>
+                        </a>
+                        <a href="#" class="nav-item">
+                            <span class="nav-icon">💬</span>
+                            <span>Mensajes</span>
+                        </a>
+                        <a href="#" class="nav-item">
+                            <span class="nav-icon">💳</span>
+                            <span>Pagos</span>
+                        </a>
+                        <a href="#" class="nav-item">
+                            <span class="nav-icon">⚙️</span>
+                            <span>Configuración</span>
+                        </a>
+                        <a href="index.html" class="nav-item">
+                            <span class="nav-icon">🚪</span>
+                            <span>Cerrar Sesión</span>
+                        </a>
+                    </nav>
+                </aside>
+
+                <div class="dashboard-content">
+                    <div class="dashboard-header">
+                        <div>
+                            <h1>¡Bienvenido, Juan!</h1>
+                            <p class="dashboard-subtitle">Aquí está un resumen de tu actividad de aprendizaje</p>
+                        </div>
+                        <a href="search-tutors.html" class="btn btn-primary">Buscar Tutores</a>
+                    </div>
+
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon">📚</div>
+                            <div class="stat-info">
+                                <h3>28</h3>
+                                <p>Sesiones Completadas</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">⏱️</div>
+                            <div class="stat-info">
+                                <h3>42h</h3>
+                                <p>Horas de Estudio</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">🎯</div>
+                            <div class="stat-info">
+                                <h3>5</h3>
+                                <p>Tutores Diferentes</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">📈</div>
+                            <div class="stat-info">
+                                <h3>+15%</h3>
+                                <p>Mejora Promedio</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <section class="dashboard-section">
+                        <div class="section-header">
+                            <h2>Próximas Sesiones</h2>
+                            <a href="#" class="section-link">Ver todas</a>
+                        </div>
+                        <div class="sessions-list">
+                            <div class="session-card">
+                                <div class="session-date">
+                                    <div class="date-day">9</div>
+                                    <div class="date-month">ENE</div>
+                                </div>
+                                <div class="session-info">
+                                    <h3>Matemáticas - Cálculo Integral</h3>
+                                    <p class="session-tutor">con María Álvarez</p>
+                                    <div class="session-meta">
+                                        <span>🕐 6:00 PM - 7:00 PM</span>
+                                        <span>💻 En Línea</span>
+                                        <span class="badge badge-success">Confirmada</span>
+                                    </div>
+                                </div>
+                                <div class="session-actions">
+                                    <a href="video-session.html" class="btn btn-primary">Unirse</a>
+                                    <button class="btn btn-outline btn-small">Reagendar</button>
+                                </div>
+                            </div>
+
+                            <div class="session-card">
+                                <div class="session-date">
+                                    <div class="date-day">12</div>
+                                    <div class="date-month">ENE</div>
+                                </div>
+                                <div class="session-info">
+                                    <h3>Programación - Python Avanzado</h3>
+                                    <p class="session-tutor">con Juan Rodríguez</p>
+                                    <div class="session-meta">
+                                        <span>🕐 5:00 PM - 6:30 PM</span>
+                                        <span>💻 En Línea</span>
+                                        <span class="badge badge-warning">Pendiente</span>
+                                    </div>
+                                </div>
+                                <div class="session-actions">
+                                    <button class="btn btn-outline">Detalles</button>
+                                </div>
+                            </div>
+
+                            <div class="session-card">
+                                <div class="session-date">
+                                    <div class="date-day">15</div>
+                                    <div class="date-month">ENE</div>
+                                </div>
+                                <div class="session-info">
+                                    <h3>Inglés - Conversación</h3>
+                                    <p class="session-tutor">con Laura Castro</p>
+                                    <div class="session-meta">
+                                        <span>🕐 7:00 PM - 8:00 PM</span>
+                                        <span>💻 En Línea</span>
+                                        <span class="badge badge-success">Confirmada</span>
+                                    </div>
+                                </div>
+                                <div class="session-actions">
+                                    <button class="btn btn-outline">Detalles</button>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <div class="dashboard-grid">
+                        <section class="dashboard-section">
+                            <div class="section-header">
+                                <h2>Tutores Favoritos</h2>
+                                <a href="#" class="section-link">Ver todos</a>
+                            </div>
+                            <div class="favorites-list">
+                                <div class="favorite-card">
+                                    <div class="favorite-avatar">MA</div>
+                                    <div class="favorite-info">
+                                        <h4>María Álvarez</h4>
+                                        <p>Matemáticas y Física</p>
+                                        <div class="star-rating">★★★★★</div>
+                                    </div>
+                                    <a href="tutor-profile.html" class="btn btn-small btn-outline">Ver Perfil</a>
+                                </div>
+
+                                <div class="favorite-card">
+                                    <div class="favorite-avatar">JR</div>
+                                    <div class="favorite-info">
+                                        <h4>Juan Rodríguez</h4>
+                                        <p>Programación</p>
+                                        <div class="star-rating">★★★★★</div>
+                                    </div>
+                                    <a href="tutor-profile.html" class="btn btn-small btn-outline">Ver Perfil</a>
+                                </div>
+
+                                <div class="favorite-card">
+                                    <div class="favorite-avatar">LC</div>
+                                    <div class="favorite-info">
+                                        <h4>Laura Castro</h4>
+                                        <p>Inglés</p>
+                                        <div class="star-rating">★★★★☆</div>
+                                    </div>
+                                    <a href="tutor-profile.html" class="btn btn-small btn-outline">Ver Perfil</a>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section class="dashboard-section">
+                            <div class="section-header">
+                                <h2>Actividad Reciente</h2>
+                            </div>
+                            <div class="activity-list">
+                                <div class="activity-item">
+                                    <div class="activity-icon">✅</div>
+                                    <div class="activity-info">
+                                        <p><strong>Sesión completada</strong> con María Álvarez</p>
+                                        <span class="activity-time">Hace 2 días</span>
+                                    </div>
+                                </div>
+
+                                <div class="activity-item">
+                                    <div class="activity-icon">⭐</div>
+                                    <div class="activity-info">
+                                        <p><strong>Reseña publicada</strong> para María Álvarez</p>
+                                        <span class="activity-time">Hace 2 días</span>
+                                    </div>
+                                </div>
+
+                                <div class="activity-item">
+                                    <div class="activity-icon">📅</div>
+                                    <div class="activity-info">
+                                        <p><strong>Sesión reservada</strong> con Juan Rodríguez</p>
+                                        <span class="activity-time">Hace 3 días</span>
+                                    </div>
+                                </div>
+
+                                <div class="activity-item">
+                                    <div class="activity-icon">💬</div>
+                                    <div class="activity-info">
+                                        <p><strong>Mensaje recibido</strong> de Laura Castro</p>
+                                        <span class="activity-time">Hace 5 días</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2025 myTEACHER. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

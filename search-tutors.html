@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscar Tutores - myTEACHER</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/search.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <a href="index.html" class="logo">myTEACHER</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="search-tutors.html">Buscar Tutores</a></li>
+                <li><a href="student-dashboard.html">Mi Dashboard</a></li>
+                <li><a href="login.html" class="btn btn-outline btn-small">Iniciar Sesión</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="search-header">
+            <div class="container">
+                <h1>Encuentra tu Tutor Ideal</h1>
+                <p>Más de 500 tutores calificados listos para ayudarte</p>
+            </div>
+        </section>
+
+        <section class="search-section">
+            <div class="container">
+                <div class="search-layout">
+                    <aside class="filters-sidebar">
+                        <div class="filter-card">
+                            <h3>Filtros de Búsqueda</h3>
+                            
+                            <div class="filter-group">
+                                <label>Materia</label>
+                                <select class="filter-select">
+                                    <option value="">Todas las materias</option>
+                                    <option value="matematicas">Matemáticas</option>
+                                    <option value="fisica">Física</option>
+                                    <option value="quimica">Química</option>
+                                    <option value="ingles">Inglés</option>
+                                    <option value="programacion">Programación</option>
+                                    <option value="biologia">Biología</option>
+                                    <option value="historia">Historia</option>
+                                    <option value="literatura">Literatura</option>
+                                    <option value="economia">Economía</option>
+                                </select>
+                            </div>
+
+                            <div class="filter-group">
+                                <label>Nivel Educativo</label>
+                                <select class="filter-select">
+                                    <option value="">Todos los niveles</option>
+                                    <option value="primaria">Primaria</option>
+                                    <option value="secundaria">Secundaria</option>
+                                    <option value="preparatoria">Preparatoria</option>
+                                    <option value="universidad">Universidad</option>
+                                    <option value="postgrado">Postgrado</option>
+                                </select>
+                            </div>
+
+                            <div class="filter-group">
+                                <label>Modalidad</label>
+                                <div class="checkbox-group">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" value="online" checked>
+                                        <span>En Línea</span>
+                                    </label>
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" value="presencial">
+                                        <span>Presencial</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="filter-group">
+                                <label>Área Geográfica</label>
+                                <select class="filter-select">
+                                    <option value="">Todas las ubicaciones</option>
+                                    <option value="cdmx">Ciudad de México</option>
+                                    <option value="guadalajara">Guadalajara</option>
+                                    <option value="monterrey">Monterrey</option>
+                                    <option value="puebla">Puebla</option>
+                                    <option value="queretaro">Querétaro</option>
+                                </select>
+                            </div>
+
+                            <div class="filter-group">
+                                <label>Precio por Hora</label>
+                                <div class="price-range">
+                                    <input type="range" min="10" max="100" value="50" class="range-slider">
+                                    <div class="price-labels">
+                                        <span>$10</span>
+                                        <span>$100</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="filter-group">
+                                <label>Calificación Mínima</label>
+                                <div class="rating-filter">
+                                    <span class="star-rating">★★★★★</span>
+                                    <span class="star-rating">★★★★☆</span>
+                                    <span class="star-rating">★★★☆☆</span>
+                                </div>
+                            </div>
+
+                            <button class="btn btn-primary btn-full">Aplicar Filtros</button>
+                            <button class="btn btn-outline btn-full">Limpiar Filtros</button>
+                        </div>
+                    </aside>
+
+                    <div class="results-content">
+                        <div class="results-header">
+                            <p class="results-count">Mostrando <strong>24 tutores</strong></p>
+                            <select class="sort-select">
+                                <option value="recommended">Recomendados</option>
+                                <option value="rating">Mejor Calificación</option>
+                                <option value="price-low">Precio: Menor a Mayor</option>
+                                <option value="price-high">Precio: Mayor a Menor</option>
+                                <option value="experience">Más Experiencia</option>
+                            </select>
+                        </div>
+
+                        <div class="tutors-grid">
+                            <div class="tutor-card card">
+                                <div class="tutor-badge badge-success">Disponible</div>
+                                <div class="tutor-avatar">
+                                    <div class="avatar-placeholder">MA</div>
+                                </div>
+                                <h3>María Álvarez</h3>
+                                <p class="tutor-subject">Matemáticas y Física</p>
+                                <div class="tutor-rating">
+                                    <span class="star-rating">★★★★★</span>
+                                    <span class="rating-count">(127 reseñas)</span>
+                                </div>
+                                <p class="tutor-description">Profesora con 8 años de experiencia en preparación para exámenes universitarios.</p>
+                                <div class="tutor-details">
+                                    <span class="detail-item">💻 En Línea</span>
+                                    <span class="detail-item">🎓 Universidad</span>
+                                </div>
+                                <div class="tutor-price">$35/hora</div>
+                                <a href="tutor-profile.html" class="btn btn-primary btn-full">Ver Perfil</a>
+                            </div>
+
+                            <div class="tutor-card card">
+                                <div class="tutor-badge badge-warning">Ocupado</div>
+                                <div class="tutor-avatar">
+                                    <div class="avatar-placeholder">JR</div>
+                                </div>
+                                <h3>Juan Rodríguez</h3>
+                                <p class="tutor-subject">Programación y Desarrollo Web</p>
+                                <div class="tutor-rating">
+                                    <span class="star-rating">★★★★★</span>
+                                    <span class="rating-count">(98 reseñas)</span>
+                                </div>
+                                <p class="tutor-description">Desarrollador Full Stack con experiencia en enseñanza de Python, JavaScript y React.</p>
+                                <div class="tutor-details">
+                                    <span class="detail-item">💻 En Línea</span>
+                                    <span class="detail-item">🎓 Profesional</span>
+                                </div>
+                                <div class="tutor-price">$45/hora</div>
+                                <a href="tutor-profile.html" class="btn btn-primary btn-full">Ver Perfil</a>
+                            </div>
+
+                            <div class="tutor-card card">
+                                <div class="tutor-badge badge-success">Disponible</div>
+                                <div class="tutor-avatar">
+                                    <div class="avatar-placeholder">LC</div>
+                                </div>
+                                <h3>Laura Castro</h3>
+                                <p class="tutor-subject">Inglés Conversacional</p>
+                                <div class="tutor-rating">
+                                    <span class="star-rating">★★★★☆</span>
+                                    <span class="rating-count">(85 reseñas)</span>
+                                </div>
+                                <p class="tutor-description">Profesora nativa con certificación TEFL. Especialista en preparación TOEFL.</p>
+                                <div class="tutor-details">
+                                    <span class="detail-item">💻 En Línea</span>
+                                    <span class="detail-item">📍 Presencial</span>
+                                </div>
+                                <div class="tutor-price">$30/hora</div>
+                                <a href="tutor-profile.html" class="btn btn-primary btn-full">Ver Perfil</a>
+                            </div>
+
+                            <div class="tutor-card card">
+                                <div class="tutor-badge badge-success">Disponible</div>
+                                <div class="tutor-avatar">
+                                    <div class="avatar-placeholder">CF</div>
+                                </div>
+                                <h3>Carlos Fernández</h3>
+                                <p class="tutor-subject">Química Orgánica</p>
+                                <div class="tutor-rating">
+                                    <span class="star-rating">★★★★★</span>
+                                    <span class="rating-count">(142 reseñas)</span>
+                                </div>
+                                <p class="tutor-description">Doctor en Química con 12 años enseñando a nivel universitario.</p>
+                                <div class="tutor-details">
+                                    <span class="detail-item">💻 En Línea</span>
+                                    <span class="detail-item">🎓 Universidad</span>
+                                </div>
+                                <div class="tutor-price">$40/hora</div>
+                                <a href="tutor-profile.html" class="btn btn-primary btn-full">Ver Perfil</a>
+                            </div>
+
+                            <div class="tutor-card card">
+                                <div class="tutor-badge badge-success">Disponible</div>
+                                <div class="tutor-avatar">
+                                    <div class="avatar-placeholder">SM</div>
+                                </div>
+                                <h3>Sofía Martínez</h3>
+                                <p class="tutor-subject">Biología y Ciencias Naturales</p>
+                                <div class="tutor-rating">
+                                    <span class="star-rating">★★★★★</span>
+                                    <span class="rating-count">(76 reseñas)</span>
+                                </div>
+                                <p class="tutor-description">Bióloga marina especializada en enseñanza secundaria y preparatoria.</p>
+                                <div class="tutor-details">
+                                    <span class="detail-item">💻 En Línea</span>
+                                    <span class="detail-item">🎓 Secundaria</span>
+                                </div>
+                                <div class="tutor-price">$28/hora</div>
+                                <a href="tutor-profile.html" class="btn btn-primary btn-full">Ver Perfil</a>
+                            </div>
+
+                            <div class="tutor-card card">
+                                <div class="tutor-badge badge-success">Disponible</div>
+                                <div class="tutor-avatar">
+                                    <div class="avatar-placeholder">DL</div>
+                                </div>
+                                <h3>Diego López</h3>
+                                <p class="tutor-subject">Historia y Geografía</p>
+                                <div class="tutor-rating">
+                                    <span class="star-rating">★★★★☆</span>
+                                    <span class="rating-count">(63 reseñas)</span>
+                                </div>
+                                <p class="tutor-description">Historiador con pasión por hacer la historia divertida y memorable.</p>
+                                <div class="tutor-details">
+                                    <span class="detail-item">💻 En Línea</span>
+                                    <span class="detail-item">📍 Presencial</span>
+                                </div>
+                                <div class="tutor-price">$25/hora</div>
+                                <a href="tutor-profile.html" class="btn btn-primary btn-full">Ver Perfil</a>
+                            </div>
+                        </div>
+
+                        <div class="pagination">
+                            <button class="page-btn" disabled>Anterior</button>
+                            <button class="page-btn active">1</button>
+                            <button class="page-btn">2</button>
+                            <button class="page-btn">3</button>
+                            <button class="page-btn">4</button>
+                            <button class="page-btn">Siguiente</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2025 myTEACHER. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

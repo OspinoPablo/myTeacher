@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Tutor - myTEACHER</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <a href="index.html" class="logo">myTEACHER</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="tutor-dashboard.html">Mi Dashboard</a></li>
+                <li>
+                    <div class="user-menu">
+                        <span class="user-avatar">MA</span>
+                        <span class="user-name">María Álvarez</span>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="dashboard-main">
+        <div class="container">
+            <div class="dashboard-layout">
+                <aside class="dashboard-sidebar">
+                    <nav class="sidebar-nav">
+                        <a href="#" class="nav-item active">
+                            <span class="nav-icon">📊</span>
+                            <span>Dashboard</span>
+                        </a>
+                        <a href="#" class="nav-item">
+                            <span class="nav-icon">📅</span>
+                            <span>Mis Sesiones</span>
+                        </a>
+                        <a href="#" class="nav-item">
+                            <span class="nav-icon">🔔</span>
+                            <span>Solicitudes (3)</span>
+                        </a>
+                        <a href="#" class="nav-item">
+                            <span class="nav-icon">⏰</span>
+                            <span>Disponibilidad</span>
+                        </a>
+                        <a href="#" class="nav-item">
+                            <span class="nav-icon">👥</span>
+                            <span>Mis Estudiantes</span>
+                        </a>
+                        <a href="#" class="nav-item">
+                            <span class="nav-icon">💬</span>
+                            <span>Mensajes</span>
+                        </a>
+                        <a href="#" class="nav-item">
+                            <span class="nav-icon">💰</span>
+                            <span>Ganancias</span>
+                        </a>
+                        <a href="#" class="nav-item">
+                            <span class="nav-icon">⭐</span>
+                            <span>Reseñas</span>
+                        </a>
+                        <a href="#" class="nav-item">
+                            <span class="nav-icon">⚙️</span>
+                            <span>Configuración</span>
+                        </a>
+                        <a href="index.html" class="nav-item">
+                            <span class="nav-icon">🚪</span>
+                            <span>Cerrar Sesión</span>
+                        </a>
+                    </nav>
+                </aside>
+
+                <div class="dashboard-content">
+                    <div class="dashboard-header">
+                        <div>
+                            <h1>¡Hola, María!</h1>
+                            <p class="dashboard-subtitle">Aquí está un resumen de tu actividad como tutora</p>
+                        </div>
+                        <div class="status-toggle">
+                            <span>Estado:</span>
+                            <button class="status-btn active">En Línea</button>
+                        </div>
+                    </div>
+
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon">💰</div>
+                            <div class="stat-info">
+                                <h3>$1,245</h3>
+                                <p>Ganancias Este Mes</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">📚</div>
+                            <div class="stat-info">
+                                <h3>35</h3>
+                                <p>Sesiones Este Mes</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">👥</div>
+                            <div class="stat-info">
+                                <h3>243</h3>
+                                <p>Total Estudiantes</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">⭐</div>
+                            <div class="stat-info">
+                                <h3>5.0</h3>
+                                <p>Calificación Promedio</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <section class="dashboard-section alert-section">
+                        <div class="alert-card">
+                            <div class="alert-icon">🔔</div>
+                            <div class="alert-content">
+                                <h3>Tienes 3 solicitudes de sesión pendientes</h3>
+                                <p>Revisa y responde a las solicitudes de tus estudiantes</p>
+                            </div>
+                            <button class="btn btn-primary">Ver Solicitudes</button>
+                        </div>
+                    </section>
+
+                    <section class="dashboard-section">
+                        <div class="section-header">
+                            <h2>Próximas Sesiones</h2>
+                            <a href="#" class="section-link">Ver todas</a>
+                        </div>
+                        <div class="sessions-list">
+                            <div class="session-card">
+                                <div class="session-date">
+                                    <div class="date-day">9</div>
+                                    <div class="date-month">ENE</div>
+                                </div>
+                                <div class="session-info">
+                                    <h3>Matemáticas - Cálculo Integral</h3>
+                                    <p class="session-tutor">con Juan Pérez</p>
+                                    <div class="session-meta">
+                                        <span>🕐 6:00 PM - 7:00 PM</span>
+                                        <span>💻 En Línea</span>
+                                        <span class="badge badge-success">Confirmada</span>
+                                    </div>
+                                </div>
+                                <div class="session-actions">
+                                    <a href="video-session.html" class="btn btn-primary">Iniciar Sesión</a>
+                                    <button class="btn btn-outline btn-small">Detalles</button>
+                                </div>
+                            </div>
+
+                            <div class="session-card">
+                                <div class="session-date">
+                                    <div class="date-day">10</div>
+                                    <div class="date-month">ENE</div>
+                                </div>
+                                <div class="session-info">
+                                    <h3>Física - Mecánica</h3>
+                                    <p class="session-tutor">con Ana García</p>
+                                    <div class="session-meta">
+                                        <span>🕐 4:00 PM - 5:30 PM</span>
+                                        <span>💻 En Línea</span>
+                                        <span class="badge badge-success">Confirmada</span>
+                                    </div>
+                                </div>
+                                <div class="session-actions">
+                                    <button class="btn btn-outline">Detalles</button>
+                                </div>
+                            </div>
+
+                            <div class="session-card">
+                                <div class="session-date">
+                                    <div class="date-day">11</div>
+                                    <div class="date-month">ENE</div>
+                                </div>
+                                <div class="session-info">
+                                    <h3>Matemáticas - Álgebra</h3>
+                                    <p class="session-tutor">con Carlos Mendoza</p>
+                                    <div class="session-meta">
+                                        <span>🕐 7:00 PM - 8:00 PM</span>
+                                        <span>📍 Presencial</span>
+                                        <span class="badge badge-success">Confirmada</span>
+                                    </div>
+                                </div>
+                                <div class="session-actions">
+                                    <button class="btn btn-outline">Detalles</button>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <div class="dashboard-grid">
+                        <section class="dashboard-section">
+                            <div class="section-header">
+                                <h2>Solicitudes Pendientes</h2>
+                            </div>
+                            <div class="requests-list">
+                                <div class="request-card">
+                                    <div class="request-student">
+                                        <div class="student-avatar">LS</div>
+                                        <div class="student-info">
+                                            <h4>Luis Sánchez</h4>
+                                            <p>Matemáticas - Universidad</p>
+                                        </div>
+                                    </div>
+                                    <div class="request-details">
+                                        <p>📅 15 de Enero, 5:00 PM</p>
+                                        <p>⏱️ 1 hora</p>
+                                    </div>
+                                    <div class="request-actions">
+                                        <button class="btn btn-secondary btn-small">Aceptar</button>
+                                        <button class="btn btn-outline btn-small">Rechazar</button>
+                                    </div>
+                                </div>
+
+                                <div class="request-card">
+                                    <div class="request-student">
+                                        <div class="student-avatar">MR</div>
+                                        <div class="student-info">
+                                            <h4>María Ramírez</h4>
+                                            <p>Física - Preparatoria</p>
+                                        </div>
+                                    </div>
+                                    <div class="request-details">
+                                        <p>📅 16 de Enero, 6:30 PM</p>
+                                        <p>⏱️ 2 horas</p>
+                                    </div>
+                                    <div class="request-actions">
+                                        <button class="btn btn-secondary btn-small">Aceptar</button>
+                                        <button class="btn btn-outline btn-small">Rechazar</button>
+                                    </div>
+                                </div>
+
+                                <div class="request-card">
+                                    <div class="request-student">
+                                        <div class="student-avatar">PT</div>
+                                        <div class="student-info">
+                                            <h4>Pedro Torres</h4>
+                                            <p>Cálculo - Universidad</p>
+                                        </div>
+                                    </div>
+                                    <div class="request-details">
+                                        <p>📅 18 de Enero, 3:00 PM</p>
+                                        <p>⏱️ 1.5 horas</p>
+                                    </div>
+                                    <div class="request-actions">
+                                        <button class="btn btn-secondary btn-small">Aceptar</button>
+                                        <button class="btn btn-outline btn-small">Rechazar</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section class="dashboard-section">
+                            <div class="section-header">
+                                <h2>Reseñas Recientes</h2>
+                                <a href="#" class="section-link">Ver todas</a>
+                            </div>
+                            <div class="reviews-list">
+                                <div class="review-item-small">
+                                    <div class="reviewer-avatar-small">JP</div>
+                                    <div class="review-content-small">
+                                        <div class="review-header-small">
+                                            <h4>Juan Pérez</h4>
+                                            <div class="star-rating">★★★★★</div>
+                                        </div>
+                                        <p>Excelente profesora! María tiene una paciencia increíble...</p>
+                                        <span class="review-time">Hace 2 días</span>
+                                    </div>
+                                </div>
+
+                                <div class="review-item-small">
+                                    <div class="reviewer-avatar-small">AG</div>
+                                    <div class="review-content-small">
+                                        <div class="review-header-small">
+                                            <h4>Ana García</h4>
+                                            <div class="star-rating">★★★★★</div>
+                                        </div>
+                                        <p>Me ayudó a prepararme para el examen de admisión...</p>
+                                        <span class="review-time">Hace 1 semana</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+
+                    <section class="dashboard-section">
+                        <div class="section-header">
+                            <h2>Gestionar Disponibilidad</h2>
+                        </div>
+                        <div class="availability-editor">
+                            <div class="availability-day">
+                                <div class="day-header">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" checked>
+                                        <span><strong>Lunes</strong></span>
+                                    </label>
+                                </div>
+                                <div class="time-slots-editor">
+                                    <div class="time-slot-edit">
+                                        <input type="time" value="16:00">
+                                        <span>-</span>
+                                        <input type="time" value="22:00">
+                                        <button class="btn-remove">✕</button>
+                                    </div>
+                                    <button class="btn btn-outline btn-small">+ Agregar Horario</button>
+                                </div>
+                            </div>
+
+                            <div class="availability-day">
+                                <div class="day-header">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" checked>
+                                        <span><strong>Martes</strong></span>
+                                    </label>
+                                </div>
+                                <div class="time-slots-editor">
+                                    <div class="time-slot-edit">
+                                        <input type="time" value="16:00">
+                                        <span>-</span>
+                                        <input type="time" value="22:00">
+                                        <button class="btn-remove">✕</button>
+                                    </div>
+                                    <button class="btn btn-outline btn-small">+ Agregar Horario</button>
+                                </div>
+                            </div>
+
+                            <button class="btn btn-primary">Guardar Cambios</button>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2025 myTEACHER. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
